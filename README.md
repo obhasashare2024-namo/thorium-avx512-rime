@@ -109,3 +109,10 @@ To eliminate PID collision, singleton lock contention (`SingletonLock`), and con
 ## License
 
 BSD-3-Clause License. Chromium is subject to the Chromium authors' license.
+
+---
+
+## Contributors & Acknowledgments
+
+- **[obhasashare2024-namo](https://github.com/obhasashare2024-namo)** — Project Lead & Maintainer
+- **Google Gemini & Anthropic Claude** — AI Engineering Collaborators (`Co-authored-by: Gemini`, `Co-authored-by: Claude`)
